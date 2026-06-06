@@ -1,0 +1,101 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.task-item {
+    background-color: #ffffff;
+}
+
+.task-item button {
+    margin-right: 10px;
+}
+
+/* Custom Styles for Top Bar */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    font-size: 1rem;
+    margin-left: 10px;
+    color: #fff !important;
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f8d7da !important; /* Light red for hover effect */
+}
+
+.navbar {
+    padding: 0.75rem 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    border-radius: 8px;
+    border: 1px solid #e1e1e1;
+}
+
+.card-header {
+    font-weight: bold;
+    font-size: 1.25rem;
+    text-align: center;
+    padding: 10px;
+}
+
+.btn-group .btn {
+    border-radius: 5px;
+    font-size: 0.875rem;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+    color: #fff !important;
+}
+
+.card {
+    border-radius: 8px;
+    border: 1px solid #e1e1e1;
+}
+
+.card-header {
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+
+.list-group-item {
+    border: none;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+.list-group-item .badge {
+    font-size: 0.75rem;
+}
+
+.btn {
+    margin-right: 5px;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.modal-content {
+    border-radius: 10px;
+}
