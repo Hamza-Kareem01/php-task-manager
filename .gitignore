@@ -1,25 +1,23 @@
-# CakePHP 3
+# Database credentials - NEVER commit this
+db.php
 
-/vendor/*
-/config/app.php
+# Environment files
+.env
+*.env
 
-/tmp/cache/models/*
-!/tmp/cache/models/empty
-/tmp/cache/persistent/*
-!/tmp/cache/persistent/empty
-/tmp/cache/views/*
-!/tmp/cache/views/empty
-/tmp/sessions/*
-!/tmp/sessions/empty
-/tmp/tests/*
-!/tmp/tests/empty
+# OS files
+.DS_Store
+Thumbs.db
 
-/logs/*
-!/logs/empty
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
 
-# CakePHP 2
+# Logs
+*.log
+error_log
 
-/app/tmp/*
-/app/Config/core.php
-/app/Config/database.php
-/vendors/*
+# PHP compiled files
+*.cache
